@@ -56,7 +56,7 @@ class USERMODEL():
                 data["EmpId"],  # Moved to the end to match the WHERE clause placeholder
 
             )
-        )
+        )#pass all paramter otherwise pass single paramter
         db.connection.commit()
         if db.cursor.rowcount > 0:
             return jsonify({"message": "Employee added successfully!"}), 201
